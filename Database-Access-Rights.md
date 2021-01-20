@@ -24,6 +24,8 @@
 ## fi_user
 * SELECT
 # Views
+## fi_op_summe
+* SELECT
 ## fi_ergebnisrechnungen
 * SELECT
 ## fi_buchungen_view
