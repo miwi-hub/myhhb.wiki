@@ -32,6 +32,8 @@
 * SELECT
 ## fi_v_kontenart
 * SELECT
+## fi_f_buchungen
+* SELECT
 # Sequences
 ## fi_quick_config_config_id_seq
 * USAGE
