@@ -36,6 +36,8 @@
 * SELECT
 ## fi_v_konto
 * SELECT
+## fi_v_config
+* SELECT
 # Sequences
 ## fi_quick_config_config_id_seq
 * USAGE
