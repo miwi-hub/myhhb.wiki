@@ -32,7 +32,9 @@
 * SELECT
 ## fi_v_kontenart
 * SELECT
-## fi_f_buchungen
+## fi_v_buchungen
+* SELECT
+## fi_v_konto
 * SELECT
 # Sequences
 ## fi_quick_config_config_id_seq
