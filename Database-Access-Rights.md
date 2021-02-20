@@ -1,3 +1,6 @@
+# Schema
+## <Schemaname>
+* USAGE
 # Tables
 ## fi_hlp_days
 * SELECT
