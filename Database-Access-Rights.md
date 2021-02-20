@@ -1,5 +1,5 @@
 # Schema
-## <Schemaname>
+## Schemaname
 * USAGE
 # Tables
 ## fi_hlp_days
